@@ -7,7 +7,7 @@ Un sencillo "Hola, mundo!" escrito en Java.
 ## Cómo ejecutarlo
 
 ```bash
-cd src
+src
 javac HolaMundo.java
 java HolaMundo
 ```
